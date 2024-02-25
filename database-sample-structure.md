@@ -1,0 +1,6 @@
+Welcome to the special-guacamole-quebec wiki!
+
+```json
+{"_id":{"$oid":"65db47dc89c0b0c14a59a4b4"},"\"sawName\"":"Jonsered","\"origin\"":"Dad's saw from Manchester","\"mix\"":"50:1","\"blade\"":{"\"length\"":{"$numberInt":"16"},"\"unit\"":"inch"},"\"storage\"":"black husq box","\"todo\"":["full clean","tune up","sharpen blade"],"\"issues\"":["idle chain move","nvr had right choke, been serviced"],"\"notes\"":["3x chains in box: 21, 22, 22"],"\"service\"":{"\"status\"":"cranks, runs sticky","\"Fall '24":["new stable fuel + oil","cranked, sticky idle chain","status: cranks, runs sticky"]}}
+
+```
